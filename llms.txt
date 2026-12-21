@@ -13,7 +13,7 @@ Facts: Based at 1111B S Governors Ave STE 40852, Dover, DE 19904, USA. Phone +1 
 
 ## How it works
 - [Approach](https://zephyrix.io/#approach): Decode (free audit), Design (custom-built system), Deploy (done-for-you launch), Distill (testing and reporting).
-- [Free audit](https://zephyrix.io/#free-audit): Reviews ad accounts, landing pages, follow-up processes and automation gaps.
+- [Free audit](https://zephyrix.io/free-audit): Reviews ad accounts, landing pages, follow-up processes and automation gaps. Request one with the enquiry form.
 - [FAQ](https://zephyrix.io/#faq): Platforms, industries, custom software, contracts, the free audit, and SEO vs AEO vs GEO.
 
 ## Results
@@ -31,7 +31,7 @@ Facts: Based at 1111B S Governors Ave STE 40852, Dover, DE 19904, USA. Phone +1 
 
 ## Company
 - [About](https://zephyrix.io/about): Who Zephyrix is and why it exists.
-- [Contact](https://zephyrix.io/contact): Book a free consultation.
+- [Contact](https://zephyrix.io/contact): Enquiry form, phone, email and office address. Book a free consultation.
 
 ## Optional
 - [Insights](https://zephyrix.io/insights): Articles on paid ads, automation and AI search.
