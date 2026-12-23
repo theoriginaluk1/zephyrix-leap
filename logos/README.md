@@ -1,8 +1,10 @@
 # Platform logos
 
-The four phase stops (Decode, Design, Deploy, Distill) show each platform as a tile. A tile shows a two-letter code until that platform's official logo file is placed in this folder and named in the `MARK` list in `index.html`.
+The four phase stops (Decode, Design, Deploy, Distill) show each platform as a name plate: the platform's name in the site's own type, with an orange dot. The plates are complete as they are and need no logo files.
 
-Use each company's own file from its brand or press kit, as SVG where it is offered, and follow that company's usage rules.
+If you later hold official logo files, a logo can take the dot's place on its plate. Place the file in this folder and name it in the `MARK` list in `index.html`.
+
+Use only each company's own file from its brand, press or partner kit, as SVG where it is offered, and follow that company's usage rules. Redrawn or approximated versions of a company's logo should not go here.
 
 | Platform | Suggested file name |
 |---|---|
@@ -15,4 +17,4 @@ Use each company's own file from its brand or press kit, as SVG where it is offe
 | Instantly | `instantly.svg` |
 | n8n | `n8n.svg` |
 
-In `index.html`, find `var MARK=` and put the file name in the empty quotes, for example `"Meta Ads":["MA","meta.svg"]`. If a file is missing, the tile falls back to its code.
+In `index.html`, find `var MARK=` and put the file name in the empty quotes, for example `"n8n":"n8n.svg"`. If a file is missing, the plate keeps its dot.
