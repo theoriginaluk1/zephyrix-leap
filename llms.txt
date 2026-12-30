@@ -8,6 +8,7 @@ Facts: Based at 1111B S Governors Ave STE 40852, Dover, DE 19904, USA. Phone +1 
 - [Performance Marketing](https://zephyrix.io/performance-marketing): Meta Ads, Google Ads, SEO, AEO and GEO, App Store Optimization and Brand Reputation Management.
 - [AI Automations](https://zephyrix.io/ai-automations): Lead capture automations, workflow automations, CRM automation, missed-call text-back and appointment booking.
 - [Software & Systems](https://zephyrix.io/#software-systems): Custom ERP systems, CMS platforms, complete backend systems and APIs, cross-platform apps for iOS, Android and the web, high-end dashboards and tracking.
+- [ERP & CMS Builds](https://zephyrix.io/#erp-cms): Custom ERP and CMS builds, taken from the first idea to production-ready designs, tested with the team and supported once live. Sales, purchases, accounts, users and reports in one place; content the team can publish without a developer.
 - [Add-Ons](https://zephyrix.io/add-ons): Single services for any plan: UI/UX, brand strategy, ad creatives, social media management, landing pages and high-conversion websites.
 - [Design & Build](https://zephyrix.io/#design-build): Brand identity, websites, content and campaigns, AI and automation systems.
 
@@ -16,7 +17,7 @@ Facts: Based at 1111B S Governors Ave STE 40852, Dover, DE 19904, USA. Phone +1 
 - [FAQ](https://zephyrix.io/#faq): Platforms, industries, custom software, contracts, the free audit, and SEO vs AEO vs GEO.
 
 ## Results
-- [Portfolio](https://zephyrix.io/#portfolio): 36 projects across five services: AI and automation, systems and CRM, product and UX, websites, brand and launch.
+- [Portfolio](https://zephyrix.io/#portfolio): 35 projects in a walk-through gallery: a round main room with four wings: AI and automation, systems and CRM, product and UX, websites, brand and launch.
 - AI and automation: AI agents and a site rebrand for a kids supplement brand (750K MRR, up from 300K; CPA down from $45 to $35), and AI receptionists adding 8 appointments a week for dental clinics.
 - Systems and CRM: a custom CRM used to onboard 107 real estate agents (Optiva Ivest, Dubai), and an ERP for a US auto parts business.
 - Product and UX: the control interface for an AI-enabled robotic arm, where task success rose from 61% to 83% (Jacobi Robotics).
@@ -24,6 +25,7 @@ Facts: Based at 1111B S Governors Ave STE 40852, Dover, DE 19904, USA. Phone +1 
 ## Company
 - [About](https://zephyrix.io/about): Who Zephyrix is and why it exists.
 - [Contact](https://zephyrix.io/contact): Enquiry form, phone, email and office address. Book a free consultation.
+- [SMS terms](https://zephyrix.io/sms-terms): How text messaging from Zephyrix works: separate consent for non-marketing and marketing texts, frequency, costs, STOP and HELP.
 
 ## Optional
 - [Insights](https://zephyrix.io/insights): Articles on paid ads, automation and AI search.
